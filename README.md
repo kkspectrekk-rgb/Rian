@@ -5,7 +5,7 @@
   <a href="https://github.com/kkspectrekk-rgb/Rian/releases/latest"><img src="https://img.shields.io/badge/下载-Windows_安装包-ef365c?style=for-the-badge&logo=windows" alt="下载 Windows 安装包"></a>
 </div>
 
-## 当前版本：1.1.6 液态玻璃试用版
+## 当前版本：1.1.6 液态玻璃
 
 [前往下载页面](https://github.com/kkspectrekk-rgb/Rian/releases/tag/v1.1.6)，选择 `Rain.1.1.6-liquid-setup.exe`（Windows x64 安装版）。当前程序未签名，Windows 可能提示未知发布者。
 
