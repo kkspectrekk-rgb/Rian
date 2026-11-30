@@ -13,53 +13,28 @@
 
 ## 截图展示
 
-### 网易云每日推荐
-
-登录网易云音乐后，打开「每日推荐」即可查看当天的推荐歌曲。
-
-![每日推荐页面显示推荐歌曲列表和网易云音乐连接状态](./docs/screenshots/daily-recommendations.png)
-
-### 配置搜索 API
-
-在设置的「ChKSz API」中填入自己的 API Key，点击「保存密钥」后即可搜索音乐。
-
-![ChKSz API 设置中的密钥输入框、保存按钮和连接状态](./docs/screenshots/api-settings.png)
-
-### 调整液态玻璃外观
-
-开启液态玻璃后，拖动滑块调整窗口背景透明度和玻璃边缘的高光强度，实时预览效果。
-
-![液态玻璃预览和透明度、高光强度滑块](./docs/screenshots/liquid-glass.png)
-
-### 切换搜索源
-
-点击搜索框右侧的平台名称，可在网易云音乐、QQ 音乐和酷狗音乐之间切换，再搜索歌曲、艺人或专辑。
-
-![搜索框旁展开的三个音乐平台选项](./docs/screenshots/search-sources.png)
-
-### 为耳机调整均衡器曲线
-
-在十段均衡器中拖动圆点，或输入各频段的增益值，按耳机听感调整曲线。调整立即生效。
-
-![十段均衡器的频率曲线和各频段增益输入框](./docs/screenshots/equalizer.png)
-
-### 导入自己的歌单
-
-在「我的歌单」中粘贴网易云音乐或 QQ 音乐的歌单分享长链接，点击「导入歌单」。
-
-![我的歌单页面中的分享链接输入框和导入歌单按钮](./docs/screenshots/playlist-import.png)
+<table>
+<tr>
+  <td align="center" valign="bottom"><a href="./docs/screenshots/daily-recommendations.png"><img src="./docs/screenshots/daily-recommendations.png" width="180" alt="每日推荐页面显示推荐歌曲列表和网易云音乐连接状态"></a><br>网易云每日推荐</td>
+  <td align="center" valign="bottom"><a href="./docs/screenshots/api-settings.png"><img src="./docs/screenshots/api-settings.png" width="180" alt="ChKSz API 设置中的密钥输入框、保存按钮和连接状态"></a><br>配置搜索 API</td>
+  <td align="center" valign="bottom"><a href="./docs/screenshots/liquid-glass.png"><img src="./docs/screenshots/liquid-glass.png" width="180" alt="液态玻璃预览和透明度、高光强度滑块"></a><br>液态玻璃外观</td>
+</tr>
+<tr>
+  <td align="center" valign="bottom"><a href="./docs/screenshots/search-sources.png"><img src="./docs/screenshots/search-sources.png" width="180" alt="搜索框旁展开的三个音乐平台选项"></a><br>切换搜索源</td>
+  <td align="center" valign="bottom"><a href="./docs/screenshots/equalizer.png"><img src="./docs/screenshots/equalizer.png" width="180" alt="十段均衡器的频率曲线和各频段增益输入框"></a><br>耳机均衡器</td>
+  <td align="center" valign="bottom"><a href="./docs/screenshots/playlist-import.png"><img src="./docs/screenshots/playlist-import.png" width="180" alt="我的歌单页面中的分享链接输入框和导入歌单按钮"></a><br>导入歌单</td>
+</tr>
+</table>
 
 ## 功能亮点
 
-- 网易云、QQ 音乐、酷狗多源搜索，歌曲、歌手和专辑分类浏览。
-- 我的歌单、收藏、当前播放列表和最近播放；网易云、QQ 分享歌单导入与刷新。
-- 本地音乐导入、筛选、批量管理、封面与歌词读取。
-- 全窗口歌词页、翻译显示记忆、分平台音质与十段均衡器。
-- 网易云每日推荐登录入口、登录状态和推荐列表缓存。
-- 悬浮返回、页面前进/后退、正在播放歌曲定位。
-- 根据实际音频强弱和封面四边颜色变化的光晕律动。
-- 真正透出桌面的窗口背景、透明度与高光调节、实时预览，可恢复不透明外观。
-- 听歌统计、可自定义快捷键、单实例启动、托盘与关闭偏好。
+| 想做什么 | Rain 可以怎么用 |
+| --- | --- |
+| **发现音乐** | 配置 ChKSz API 后，在网易云音乐、QQ 音乐和酷狗音乐之间切换，按歌曲、歌手或专辑搜索。登录网易云音乐即可查看每日推荐，推荐列表会缓存到本机。 |
+| **整理音乐库** | 粘贴分享长链接即可导入、刷新网易云或 QQ 音乐歌单。本地歌曲支持筛选和批量管理，还能读取封面与歌词。收藏、播放队列和最近播放都可随时查看。 |
+| **调音与看词** | 按平台设置音质，用十段均衡器为耳机调整曲线。打开全窗口歌词可查看翻译，播放器会记住翻译的显示偏好。 |
+| **调整桌面外观** | 拖动滑块即可预览液态玻璃的透明度与边缘高光，也可恢复不透明外观。播放时，光晕随音频强弱律动，颜色取自封面四边。 |
+| **日常播放** | 用自定义快捷键操控播放器，通过悬浮返回、前进与后退或歌曲定位快速导航。还可查看听歌统计、设置托盘与关闭行为，重复启动时只保留一个实例。 |
 
 液态玻璃为风格模拟，不是 iOS 原生光学折射。透明效果受系统和显卡影响，Windows 11 支持时可启用 Acrylic。在线内容和音质取决于平台、账户权限及所配置服务。
 
